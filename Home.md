@@ -1,1 +1,1 @@
-Welcome to the pihole-mcp-server wiki!
+# Welcome to the Pihole MCP Server wiki!
